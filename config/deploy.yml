@@ -11,6 +11,8 @@ servers:
       - 10.10.91.23
     labels:
       kamal-proxy: "true"
+    options:
+      memory: 768m
   # job:
   #   hosts:
   #     - 192.168.0.1
