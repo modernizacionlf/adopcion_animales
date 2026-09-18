@@ -63,6 +63,10 @@ class Report < ApplicationRecord
     MobilityEstimator.new(self).probable_zone
   end
 
+  def allowed_to_destroy?
+    !sightings.any?
+  end
+
   private
 
   def photo_presence
